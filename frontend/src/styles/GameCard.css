@@ -1,0 +1,128 @@
+.game-card {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  border: 2px solid #334155;
+  border-radius: 10px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.game-card:hover {
+  transform: translateY(-5px);
+  border-color: #3b82f6;
+  box-shadow: 0 8px 12px rgba(59, 130, 246, 0.3);
+}
+
+.game-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.game-status-badge {
+  background-color: #ef4444;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.game-turn-count {
+  color: #94a3b8;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.game-matchup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.agent-display {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.agent-color-indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.agent-color-indicator.red {
+  background-color: #ef4444;
+}
+
+.agent-color-indicator.blue {
+  background-color: #3b82f6;
+}
+
+.agent-name {
+  font-size: 16px;
+  color: #e2e8f0;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.vs-separator {
+  text-align: center;
+  color: #64748b;
+  font-weight: 700;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.game-card-footer {
+  text-align: right;
+}
+
+.click-prompt {
+  color: #60a5fa;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.game-card:hover .click-prompt {
+  color: #93c5fd;
+}
+
+/* TBD game styling */
+.game-card.tbd {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.game-card.tbd:hover {
+  transform: none;
+  border-color: #334155;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.tbd-badge {
+  background: linear-gradient(135deg, #666, #888);
+  animation: none;
+}
+
+.game-card.tbd .click-prompt {
+  color: #64748b;
+}
+

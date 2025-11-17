@@ -1,0 +1,20 @@
+tournament:
+  base_port: 5008
+  port_range: [5008, 5042]  # 35 ports total
+  max_concurrent_games: 6
+  game_timeout: 4.5  # seconds per move
+  max_turns: 200
+  
+brackets:
+  bracket_a_size: 18
+  bracket_b_size: 17
+  finalists_per_bracket: 6  # Top 6 from each bracket
+  
+server:
+  host: "0.0.0.0"
+  port: 5000
+  
+agent_startup:
+  health_check_timeout: 15  # seconds to wait for agent to start
+  health_check_interval: 0.5  # seconds between health checks
+
